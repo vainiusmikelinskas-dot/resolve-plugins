@@ -1,0 +1,9 @@
+{
+  "name": "vinnyfilms",
+  "description": "Video editing plugins for DaVinci Resolve Studio.",
+  "owner": { "name": "VinnyFilms" },
+  "plugins": [
+    { "name": "reel-desk", "source": "./plugins/reel-desk", "description": "Cut talking-head footage into captioned vertical reels inside DaVinci Resolve." },
+    { "name": "clip-shuffler", "source": "./plugins/clip-shuffler", "description": "Turn one timeline of ad takes into many ad variants inside DaVinci Resolve." }
+  ]
+}

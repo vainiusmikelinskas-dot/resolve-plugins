@@ -1,0 +1,8 @@
+{
+  "name": "clip-shuffler",
+  "version": "0.1.0",
+  "description": "Turn one timeline of ad takes into many ad variants inside DaVinci Resolve.",
+  "author": { "name": "VinnyFilms" },
+  "license": "MIT",
+  "keywords": ["davinci-resolve", "video-editing", "ads", "ad-variants", "hook-testing"]
+}

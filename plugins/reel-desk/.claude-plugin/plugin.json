@@ -1,0 +1,8 @@
+{
+  "name": "reel-desk",
+  "version": "0.1.0",
+  "description": "Cut talking-head footage into captioned vertical reels inside DaVinci Resolve.",
+  "author": { "name": "VinnyFilms" },
+  "license": "MIT",
+  "keywords": ["davinci-resolve", "video-editing", "captions", "reels", "shorts"]
+}

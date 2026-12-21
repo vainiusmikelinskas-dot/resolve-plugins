@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <rect width="1024" height="1024" fill="#F2542D"/>
+  <!-- a vertical frame, cut in two and shifted -->
+  <path d="M352 132H700a52 52 0 0 1 52 52V396L300 530V184a52 52 0 0 1 52-52Z" fill="#FFF3E0"/>
+  <path d="M272 598 724 464V840a52 52 0 0 1-52 52H324a52 52 0 0 1-52-52Z" fill="#FFF3E0"/>
+  <!-- caption -->
+  <rect x="340" y="700" width="316" height="84" rx="24" fill="#1F1A2E"/>
+</svg>
